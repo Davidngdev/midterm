@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blue Wave Bistro | Midterm Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- HEADER + NAVIGATION -->
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-mark">B</span>
+      <span class="logo-text">Blue Wave Bistro</span>
+    </div>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Fresh Flavors by the Blue Wave</h1>
+        <p>
+          Enjoy modern cuisine in a warm, coastal-inspired atmosphere. Perfect for family dinners,
+          date nights, and celebrations.
+        </p>
+        <a href="#contact" class="btn-primary">Book a Table</a>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <img src="midterm/Dish1.webp" alt="Interior of Blue Wave Bistro restaurant" class="hero-image">
+      </div>
+    </section>
+
+    <!-- SPECIALS SECTION -->
+    <section id="menu" class="section">
+      <h2>Today's Specials</h2>
+      <p class="section-intro">
+        Crafted with fresh ingredients and a touch of the ocean breeze.
+      </p>
+
+      <div class="specials-grid">
+        <article class="card">
+          <h3>Grilled Lemon Herb Salmon</h3>
+          <p>Served with garlic mashed potatoes and seasonal vegetables.</p>
+          <p class="price">$24</p>
+        </article>
+
+        <article class="card">
+          <h3>Blue Wave Burger</h3>
+          <p>Juicy Angus beef, blue cheese, caramelized onions and house fries.</p>
+          <p class="price">$18</p>
+        </article>
+
+        <article class="card">
+          <h3>Coastal Shrimp Pasta</h3>
+          <p>Creamy garlic sauce, sautéed shrimp and fresh herbs.</p>
+          <p class="price">$21</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section about-section">
+      <div class="about-text">
+        <h2>About Blue Wave Bistro</h2>
+        <p>
+          Blue Wave Bistro is a neighborhood restaurant focused on simple, flavorful dishes.
+          Our chefs combine fresh local ingredients with coastal favorites to create a relaxed,
+          memorable dining experience.
+        </p>
+        <p>
+          Whether you're stopping by for a quick lunch or celebrating a special occasion,
+          our team is here to make you feel at home.
+        </p>
+      </div>
+
+      <div class="about-image-wrapper">
+        <img src="midterm/dish2.webp" alt="Good food is served" class="about-image">
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="section gallery-section">
+      <h2>Gallery</h2>
+      <p class="section-intro">
+        A glimpse of our dishes and cozy atmosphere.
+      </p>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img src="midterm/dish3.webp" alt="Close-up of a plated meal">
+          <figcaption>Chef's Signature Dish</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="midterm/dish4.webp" alt="Dining tables and decor inside the restaurant">
+          <figcaption>Warm, inviting interior</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="midterm/dish5.webp" alt="Good food">
+          <figcaption>Fresh food</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <h2>Contact & Hours</h2>
+
+      <div class="contact-grid">
+        <div>
+          <h3>Visit Us</h3>
+          <p>123 Ocean Avenue<br>Fremont, CA 94536</p>
+
+          <h3>Hours</h3>
+          <p>
+            Mon – Thu: 11:30 AM – 9:00 PM<br>
+            Fri – Sat: 11:30 AM – 10:30 PM<br>
+            Sun: 11:00 AM – 8:00 PM
+          </p>
+        </div>
+
+        <div>
+          <h3>Reservations</h3>
+          <p>Phone: (555) 123-4567</p>
+          <p>Email: reservations@bluewavebistro.com</p>
+
+          <form class="contact-form">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Your name">
+
+            <label for="guests">Number of guests</label>
+            <input id="guests" type="number" min="1" placeholder="2">
+
+            <label for="date">Preferred date</label>
+            <input id="date" type="date">
+
+            <button type="submit" class="btn-secondary">
+              Send Request
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>© 2025 Blue Wave Bistro · Midterm Project by David</p>
+  </footer>
+</body>
+</html>
